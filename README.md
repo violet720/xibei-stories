@@ -4,7 +4,7 @@
 >
 > **台南，不只有舊城。**　**熱鬧是一時的，生活是一輩子的。**
 
-[溪北3D島](https://violet720.github.io/xibei-stories-/) · [空間統計](https://violet720.github.io/xibei-stories-/spatial.html) · [高齡就醫](https://violet720.github.io/xibei-stories-/healthcare.html)
+[溪北3D島](https://violet720.github.io/xibei-stories/) · [空間統計](https://violet720.github.io/xibei-stories/spatial.html) · [高齡就醫](https://violet720.github.io/xibei-stories/healthcare.html)
 
 **網站前端與部署**
 
@@ -34,16 +34,16 @@
 
 | 模組 | 功能與研究方法 |
 | --- | --- |
-| [地方文化小島](https://violet720.github.io/xibei-stories-/) | 3D／2D 導覽、日夜切換、五分車、收藏、隨機抽樣 |
-| [資料探索](https://violet720.github.io/xibei-stories-/vue-explore.html) | Vue 3 行政區與類別篩選 |
-| [GIS 地圖](https://violet720.github.io/xibei-stories-/gis-map.html) | 行政界線、文化資料分布與密度 |
-| [空間統計](https://violet720.github.io/xibei-stories-/spatial.html) | 官方人口、人口高齡化、密度、人口變動、Moran's I、LISA 與排列檢定 |
-| [高齡就醫](https://violet720.github.io/xibei-stories-/healthcare.html) | 醫療資源密度、健保診所名冊、科別篩選與外部導航 |
-| [公共運輸](https://violet720.github.io/xibei-stories-/transit.html) | 公車服務分布、BFS 最少搭乘與轉乘 |
-| [濕地生態](https://violet720.github.io/xibei-stories-/wetland.html) | 七股潟湖、潮位與黑面琵鷺棲地模擬 |
-| [行程規劃](https://violet720.github.io/xibei-stories-/route-planner.html) | 動態規劃、時間預算與景點時間窗 |
-| [農漁業供應鏈](https://violet720.github.io/xibei-stories-/supply-chain.html) | 最小成本流與配送情境模擬 |
-| [資訊安全管理](https://violet720.github.io/xibei-stories-/isms.html) | ISO 27001 參考架構、風險評估、SHA-256、CodeQL |
+| [地方文化小島](https://violet720.github.io/xibei-stories/) | 3D／2D 導覽、日夜切換、五分車、收藏、隨機抽樣 |
+| [資料探索](https://violet720.github.io/xibei-stories/vue-explore.html) | Vue 3 行政區與類別篩選 |
+| [GIS 地圖](https://violet720.github.io/xibei-stories/gis-map.html) | 行政界線、文化資料分布與密度 |
+| [空間統計](https://violet720.github.io/xibei-stories/spatial.html) | 官方人口、人口高齡化、密度、人口變動、Moran's I、LISA 與排列檢定 |
+| [高齡就醫](https://violet720.github.io/xibei-stories/healthcare.html) | 醫療資源密度、健保診所名冊、科別篩選與外部導航 |
+| [公共運輸](https://violet720.github.io/xibei-stories/transit.html) | 公車服務分布、BFS 最少搭乘與轉乘 |
+| [濕地生態](https://violet720.github.io/xibei-stories/wetland.html) | 七股潟湖、潮位與黑面琵鷺棲地模擬 |
+| [行程規劃](https://violet720.github.io/xibei-stories/route-planner.html) | 動態規劃、時間預算與景點時間窗 |
+| [農漁業供應鏈](https://violet720.github.io/xibei-stories/supply-chain.html) | 最小成本流與配送情境模擬 |
+| [資訊安全管理](https://violet720.github.io/xibei-stories/isms.html) | ISO 27001 參考架構、風險評估、SHA-256、CodeQL |
 
 ## 高齡人口與就醫可及性
 
@@ -68,8 +68,8 @@ HTML／CSS／JavaScript、Three.js、Vue 3、Leaflet、GeoJSON、Python／GeoPan
 ## 本機執行
 
 ```bash
-git clone https://github.com/violet720/xibei-stories-.git
-cd xibei-stories-
+git clone https://github.com/violet720/xibei-stories.git
+cd xibei-stories
 python3 -m http.server 8000
 ```
 
@@ -77,7 +77,7 @@ python3 -m http.server 8000
 
 ## 文件與開發方式
 
-[系統設計](docs/system-design.md) · [專案案例](docs/project-case-study.md) · [GIS 來源](data/gis/provenance.json) · [GIS 處理](docs/gis-boundary-pipeline.md) · [抽樣](docs/math-and-sampling.md) · [供應鏈模型](docs/supply-chain.md) · [資安](docs/security.md) · [內容維護](docs/content-guide.md) · [歷史 README](docs/readme-archive-2026-12.md) · [測試與部署](https://github.com/violet720/xibei-stories-/actions)
+[系統設計](docs/system-design.md) · [專案案例](docs/project-case-study.md) · [GIS 來源](data/gis/provenance.json) · [GIS 處理](docs/gis-boundary-pipeline.md) · [抽樣](docs/math-and-sampling.md) · [供應鏈模型](docs/supply-chain.md) · [資安](docs/security.md) · [內容維護](docs/content-guide.md) · [歷史 README](docs/readme-archive-2026-12.md) · [測試與部署](https://github.com/violet720/xibei-stories/actions)
 
 個人主導地方內容、需求及介面設計，透過自學與 AI 協作實作，並以版本控制、測試及實際操作逐步修正。
 
