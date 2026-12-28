@@ -12,7 +12,7 @@
 
 **專案定位：** 為個人持續開發的跨領域資訊系統專案 
 **知識領域：** 公共行政、資訊管理、地方文化、區域發展與數位治理  
-**線上系統：** [曾文溪北，沓沓仔行](https://violet720.github.io/xibei-stories-/)  
+**線上系統：** [曾文溪北，沓沓仔行](https://violet720.github.io/xibei-stories/)  
 **正式站點技術：** HTML5、CSS3、Vanilla JavaScript、Three.js r128、WebGL、GitHub Pages  
 **擴充與開發中：** Vue 3 獨立資料探索、Python／GeoPandas GIS 前處理、Leaflet 地圖試作（尚未匯入官方界線）
 
@@ -346,13 +346,13 @@ Three.js 用於呈現空間意象與探索介面；原生 JavaScript 適合現�
 
 已新增 [Vue 3 探索資料頁原始碼](vue-explore.html)、[Vue 程式](src/vue-explore.js) 與 [專用樣式](styles/vue-explore.css)，並在首頁新增「📊 資料探索」入口。資料面板讀取既有 `data/districts.json`、`data/attractions.json`，提供 12 區與探索項目收錄數、文化類別、關鍵字搜尋及行政區篩選；和 Three.js 3D 主程式分離，不影響既有 3D／2D 導覽。
 
-**部署與驗證狀態（2026-12-12）：** 原始碼已提交至 `main`，GitHub Actions／CodeQL 最近一次檢查通過；但使用者回報 [Vue 頁面預定網址](https://violet720.github.io/xibei-stories-/vue-explore.html) 顯示 **404**，因此**尚未確認該頁面可由 GitHub Pages 正常存取**。已在 [GitHub Actions 工作流程](.github/workflows/visual-check.yml) 新增 Vue 入口與資產檔檢查，並啟用 **Smoke／Visual Test 通過後才執行的 Pages 部署工作**。**仍須由儲存庫管理者至 Settings → Pages → Build and deployment → Source 選擇 GitHub Actions**，並確認部署工作成功與公開網址可用；不能僅以原始碼存在或 CI 成功推論已上線。
+**部署與驗證狀態（2026-12-12）：** 原始碼已提交至 `main`，GitHub Actions／CodeQL 最近一次檢查通過；但使用者回報 [Vue 頁面預定網址](https://violet720.github.io/xibei-stories/vue-explore.html) 顯示 **404**，因此**尚未確認該頁面可由 GitHub Pages 正常存取**。已在 [GitHub Actions 工作流程](.github/workflows/visual-check.yml) 新增 Vue 入口與資產檔檢查，並啟用 **Smoke／Visual Test 通過後才執行的 Pages 部署工作**。**仍須由儲存庫管理者至 Settings → Pages → Build and deployment → Source 選擇 GitHub Actions**，並確認部署工作成功與公開網址可用；不能僅以原始碼存在或 CI 成功推論已上線。
 
 此模組是**文化資料探索**，並非 GIS 空間分析、實地景點數排名或統計推論；Vue CDN 依賴仍需後續評估 SRI、自管資產與 CSP 相容性。
 
 ## 06｜網站使用與本機開發
 
-1. 開啟[線上網站](https://violet720.github.io/xibei-stories-/)。
+1. 開啟[線上網站](https://violet720.github.io/xibei-stories/)。
 2. 旋轉或縮放 3D 小島，點選行政區進入主題總覽。
 3. 選擇探索項目閱讀摘要及相關完整故事，或切換至 2D 圖文模式。
 4. 從右下角「📚 地方故事」進入文章索引。
@@ -397,7 +397,7 @@ src/             模組化程式實驗版本（非正式站點入口）
 | Severity | High（掃描規則分級） |
 | 受影響檔案 | `tests/source.test.mjs` |
 | 處置狀態 | Fixed |
-| 修復紀錄 | [Pull Request #2](https://github.com/violet720/xibei-stories-/pull/2) |
+| 修復紀錄 | [Pull Request #2](https://github.com/violet720/xibei-stories/pull/2) |
 
 **問題分析（Root Cause Analysis）**
 
@@ -476,11 +476,11 @@ data/*.json → SHA-256 Digest → Approved Hash Baseline
 | `tests/source.test.mjs` | 已知輸入摘要測試、內容異動偵測及基準值比對 |
 | GitHub Actions | 將雜湊報告與完整性驗證整合至 CI 工作流程 |
 
-目前基準值清單包含四項資料資產：`data/districts.json`、`data/attractions.json`、`data/stories.json` 及 `data/district-relations.json`。系統會在 CI 流程中檢查已登錄的資料檔案；比對失敗時，驗證程式將回傳非零結束碼。四份資料已納入基準值管理，並於 **macOS 本機（Node.js v26.13.1）**執行完整性驗證，四項比對均為 `PASS`；修復基準值格式的 [PR #6](https://github.com/violet720/xibei-stories-/pull/6) 亦已通過 **GitHub Actions Ubuntu Linux Runner** 的 CI 測試並合併至 `main`。此結果驗證了已登錄資料與核准基準值的一致性，以及跨平台自動化驗證流程；尚不代表已完成蓄意竄改的負向測試或強制部署閘門。
+目前基準值清單包含四項資料資產：`data/districts.json`、`data/attractions.json`、`data/stories.json` 及 `data/district-relations.json`。系統會在 CI 流程中檢查已登錄的資料檔案；比對失敗時，驗證程式將回傳非零結束碼。四份資料已納入基準值管理，並於 **macOS 本機（Node.js v26.13.1）**執行完整性驗證，四項比對均為 `PASS`；修復基準值格式的 [PR #6](https://github.com/violet720/xibei-stories/pull/6) 亦已通過 **GitHub Actions Ubuntu Linux Runner** 的 CI 測試並合併至 `main`。此結果驗證了已登錄資料與核准基準值的一致性，以及跨平台自動化驗證流程；尚不代表已完成蓄意竄改的負向測試或強制部署閘門。
 
 **跨平台開發與 Linux CI（Cross-Platform Development & Linux-Based CI）**
 
-本專案以 **macOS Terminal** 進行本機開發、Git 版本控制及 Node.js SHA-256 完整性驗證，再透過 **GitHub Actions 的 Ubuntu Linux Runner** 執行 Smoke Test、雜湊基準值比對與 Playwright 瀏覽器測試。SHA-256 基準值修復經由獨立 Git 分支、Commit、Push、[PR #6](https://github.com/violet720/xibei-stories-/pull/6) 與 Linux CI 驗證後合併，形成可追溯的跨平台變更管理流程。此經驗屬 **Linux-Based CI**，不等同於已完成 Linux 本機安裝或系統管理實作。
+本專案以 **macOS Terminal** 進行本機開發、Git 版本控制及 Node.js SHA-256 完整性驗證，再透過 **GitHub Actions 的 Ubuntu Linux Runner** 執行 Smoke Test、雜湊基準值比對與 Playwright 瀏覽器測試。SHA-256 基準值修復經由獨立 Git 分支、Commit、Push、[PR #6](https://github.com/violet720/xibei-stories/pull/6) 與 Linux CI 驗證後合併，形成可追溯的跨平台變更管理流程。此經驗屬 **Linux-Based CI**，不等同於已完成 Linux 本機安裝或系統管理實作。
 
 **資訊管理意涵（Data Governance & Change Management）**
 

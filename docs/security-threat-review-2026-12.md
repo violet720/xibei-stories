@@ -28,9 +28,9 @@
 
 ## Implemented / 已實作或可追溯
 
-- CodeQL 靜態分析及測試檔 `js/bad-tag-filter` 警示修補：[PR #2](https://github.com/violet720/xibei-stories-/pull/2)。
+- CodeQL 靜態分析及測試檔 `js/bad-tag-filter` 警示修補：[PR #2](https://github.com/violet720/xibei-stories/pull/2)。
 - Node.js / Playwright / GitHub Actions 測試流程；結果應以每次 CI 記錄確認。
-- SHA-256 資料完整性比對：[PR #6](https://github.com/violet720/xibei-stories-/pull/6)。
+- SHA-256 資料完整性比對：[PR #6](https://github.com/violet720/xibei-stories/pull/6)。
 - `scripts/check-php-exposure.mjs`：CI 檢查 repository 中有無新加入的 PHP 程式、疑似 PHP 伺服器設定或 `composer.json`，避免在未經評估下擴大技術攻擊面。**僅為檔案與設定清單檢查，不是漏洞掃描器，無法證明平台底層沒有風險。**
 
 ## Maintenance backlog / 維護優先順序

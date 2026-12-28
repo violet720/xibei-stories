@@ -2,7 +2,7 @@
 
 **地方文化資訊整合與互動式探索網站**
 
-[開啟網站](https://violet720.github.io/xibei-stories-/)｜[返回 README](../README.md)
+[開啟網站](https://violet720.github.io/xibei-stories/)｜[返回 README](../README.md)
 
 ## 專案的產生
 
